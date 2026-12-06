@@ -101,13 +101,15 @@ The build scripts and `themes.json` are **MIT** licensed. Compiled cursor themes
 
 Upstream source is pinned to [`f4ccfe8`](https://github.com/rtgiskard/bibata_cursor/tree/f4ccfe8abb63fddc7b3ce51a866fd8378395cb3d). The pin is maintained in `scripts/source_provenance.py`.
 
-<div align="right">
+## Star History
+
+<div align="center">
 
 <a href="https://www.star-history.com/?repos=SakibShahariar%2Fmaterial-bibata-cursor&type=date&legend=top-left">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SakibShahariar/material-bibata-cursor&type=date&theme=dark&legend=top-left" />
     <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=SakibShahariar/material-bibata-cursor&type=date&legend=top-left" />
-    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=SakibShahariar/material-bibata-cursor&type=date&legend=top-left" width="400" />
+    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=SakibShahariar/material-bibata-cursor&type=date&legend=top-left" />
   </picture>
 </a>
 

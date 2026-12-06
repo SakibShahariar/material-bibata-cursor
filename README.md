@@ -100,3 +100,15 @@ For contributors: [cursor shapes](docs/CURSOR_SHAPES.md),
 The build scripts and `themes.json` are **MIT** licensed. Compiled cursor themes are derivative of [Bibata_Cursor](https://github.com/rtgiskard/bibata_cursor) and are **GPL-3.0-or-later**. Redistributed compiled themes must retain the upstream license and attribution; see [LICENSE](LICENSE) and the release archive's `CREDITS.txt`.
 
 Upstream source is pinned to [`f4ccfe8`](https://github.com/rtgiskard/bibata_cursor/tree/f4ccfe8abb63fddc7b3ce51a866fd8378395cb3d). The pin is maintained in `scripts/source_provenance.py`.
+
+<div align="right">
+
+<a href="https://www.star-history.com/?repos=SakibShahariar%2Fmaterial-bibata-cursor&type=date&legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SakibShahariar/material-bibata-cursor&type=date&theme=dark&legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=SakibShahariar/material-bibata-cursor&type=date&legend=top-left" />
+    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=SakibShahariar/material-bibata-cursor&type=date&legend=top-left" width="400" />
+  </picture>
+</a>
+
+</div>

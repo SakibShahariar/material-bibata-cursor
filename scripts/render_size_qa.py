@@ -31,7 +31,7 @@ from spinner_colors import recolor_entries
 
 BIBATA_DIR = REPO_ROOT / "scripts" / "bibata_cursor"
 THEMES_JSON = REPO_ROOT / "themes.json"
-XCURSOR_SIZES = (16, 20, 22, 24, 28, 32, 48, 64, 72, 84, 96)
+XCURSOR_SIZES = (16, 20, 24, 28, 32, 40, 48, 56, 64, 72, 96)
 WINDOWS_SIZES = (16, 24, 32, 48, 64, 128)
 # Representative categories: thin strokes, outline, detail, animation, corner.
 SHAPES = ("left_ptr", "xterm", "bd_double_arrow", "wait", "bottom_right_corner", "circle", "copy", "zoom-in")

@@ -17,7 +17,7 @@ THEME_PREFIX = "Bibata-Material-"
 # The pinned Bibata Xcursor size ladder. Keep this in sync with
 # docs/SVG_CURSORS.md and scripts/bibata_cursor/config/build.toml.
 EXPECTED_XCURSOR_SIZES = {
-    16, 20, 22, 24, 28, 32, 48, 64, 72, 84, 96,
+    16, 20, 24, 28, 32, 40, 48, 56, 64, 72, 96,
 }
 XCURSOR_IMAGE_TYPE = 0xFFFD0002
 XCURSOR_FILE_HEADER = struct.Struct("<4sIII")

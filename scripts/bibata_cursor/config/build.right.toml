@@ -4,7 +4,7 @@ comment = 'Bibata is open source, compact, and material designed cursor set.'
 website = 'https://www.bibata.live'
 
 [cursor_defaults]
-x11_sizes = [16, 20, 22, 24, 28, 32, 48, 64, 72, 84, 96]
+x11_sizes = [16, 20, 24, 28, 32, 40, 48, 56, 64, 72, 96]
 win_sizes = [24]
 x_hotspot = 128
 y_hotspot = 128

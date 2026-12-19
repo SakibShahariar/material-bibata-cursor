@@ -23,13 +23,17 @@ If you installed themes before SVG export existed, there's nothing to
 undo: `just svg` regenerates the scalable tree without recompiling
 anything.
 
-The Xcursor bitmap ladder is the pinned Bibata default:
-**16, 20, 22, 24, 28, 32, 48, 64, 72, 84, and 96px**. CI validates that
-every generated Xcursor file contains this complete size set. This keeps
-build cost and release size aligned with upstream; sizes between these
-steps are interpolated by the desktop, which can look slightly soft at
-some fractional scaling factors. Windows `.cur` files use a separate 16,
-24, 32, 48, 64, and 128px ladder; scalable SVG cursors retain a 256-unit
+The Xcursor bitmap ladder is:
+**16, 20, 24, 28, 32, 40, 48, 56, 64, 72, and 96px**. CI validates that
+every generated Xcursor file contains this complete size set. The ladder
+extends the pinned Bibata default with 40 and 56px (common intermediate
+settings) in place of 22 and 84px (rarely requested), keeping the same
+number of sizes and therefore the same build cost and release size.
+libXcursor does not interpolate: it picks the closest available image, so
+a request for an unshipped size gets the nearest step. Wayland
+compositors may scale it instead, which can look slightly soft at some
+fractional scaling factors. Windows `.cur` files use a separate 16, 24,
+32, 48, 64, and 128px ladder; scalable SVG cursors retain a 256-unit
 source canvas.
 
 ## Build flow
